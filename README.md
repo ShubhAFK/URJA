@@ -165,18 +165,12 @@ Clips are saved locally to git-ignored `models/wake/ref/`.
 ## Screenshots
 
 | Idle Aurora Core HUD | Listening / Speaking Transcript |
-|---|---|
-<img width="709" height="452" alt="1797925921375_image" src="https://github.com/user-attachments/assets/3fc2314c-3600-40b6-8842-b3094594244b" />
+| :---: | :---: |
+| <img width="709" height="452" alt="1797925921375_image" src="https://github.com/user-attachments/assets/3fc2314c-3600-40b6-8842-b3094594244b" /> | <img width="709" height="452" alt="1797925935799_image" src="https://github.com/user-attachments/assets/92f1b71e-f108-46a6-a95a-db3412796c23" /> |
 
-| Research / Writing Progress | 
-|---|---|
-<img width="709" height="452" alt="1797925935799_image" src="https://github.com/user-attachments/assets/92f1b71e-f108-46a6-a95a-db3412796c23" />
-
-| Windows System Tray |
-
-<img width="174" height="183" alt="1797925896860_image" src="https://github.com/user-attachments/assets/f52c9f67-7c08-4368-97d3-72a15260ba7d" />
-
-
+| Research / Writing Progress | Windows System Tray |
+| :---: | :---: |
+| <img width="709" height="452" alt="1797925935799_image" src="https://github.com/user-attachments/assets/92f1b71e-f108-46a6-a95a-db3412796c23" /> | <img width="174" height="183" alt="1797925896860_image" src="https://github.com/user-attachments/assets/f52c9f67-7c08-4368-97d3-72a15260ba7d" /> |
 ---
 
 ## Security & Privacy
