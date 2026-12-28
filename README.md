@@ -164,15 +164,18 @@ Clips are saved locally to git-ignored `models/wake/ref/`.
 
 ## Screenshots
 
-*(Placeholder paths — drop screenshots into [`assets/screenshots/`](assets/screenshots/README.md).)*
-
 | Idle Aurora Core HUD | Listening / Speaking Transcript |
 |---|---|
-| ![URJA Idle HUD](assets/screenshots/hud-idle.png) | ![URJA Listening HUD](assets/screenshots/hud-listening.png) |
+<img width="709" height="452" alt="1797925921375_image" src="https://github.com/user-attachments/assets/3fc2314c-3600-40b6-8842-b3094594244b" />
 
-| Research / Writing Progress | Windows System Tray |
+| Research / Writing Progress | 
 |---|---|
-| ![URJA Research HUD](assets/screenshots/hud-research.png) | ![URJA System Tray](assets/screenshots/system-tray.png) |
+<img width="709" height="452" alt="1797925935799_image" src="https://github.com/user-attachments/assets/92f1b71e-f108-46a6-a95a-db3412796c23" />
+
+| Windows System Tray |
+
+<img width="174" height="183" alt="1797925896860_image" src="https://github.com/user-attachments/assets/f52c9f67-7c08-4368-97d3-72a15260ba7d" />
+
 
 ---
 
