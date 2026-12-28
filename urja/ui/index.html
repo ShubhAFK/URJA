@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <!-- Offline only: no remote origins allowed. -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'none'" />
+  <title>URJA</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="stage"></canvas>
+
+  <div id="hud">
+    <header class="topbar pywebview-drag-region">
+      <div class="brand pywebview-drag-region">
+        <span class="pulse-dot"></span>
+        <span class="logo">URJA</span><span class="dim">// NEURAL CORE</span>
+      </div>
+      <div class="winbtns">
+        <button id="btn-min" tabindex="-1" title="Minimise">&#8211;</button>
+        <button id="btn-close" tabindex="-1" title="Hide to tray">&#215;</button>
+        <button id="btn-quit" tabindex="-1" title="Quit URJA completely">QUIT</button>
+      </div>
+    </header>
+
+    <div class="corner tl"></div><div class="corner tr"></div>
+    <div class="corner bl"></div><div class="corner br"></div>
+
+    <section class="status">
+      <div class="row"><span class="k">STATE</span><span id="hud-state" class="v">IDLE</span></div>
+      <div class="row"><span class="k">BRAIN</span><span id="hud-brain" class="v tag">LOCAL</span></div>
+      <div class="row"><span class="k">LINK</span><span id="hud-net" class="v">ONLINE</span></div>
+      <div class="row"><span class="k">WAKE</span><span id="hud-wake" class="v" data-status="off">OFF</span></div>
+      <div class="meter"><div id="hud-level"></div></div>
+    </section>
+
+    <section id="transcript" class="transcript"></section>
+
+    <form id="ask" class="ask" autocomplete="off">
+      <button id="btn-mic" type="button" tabindex="-1" class="mic-btn" title="Push to talk (Space)">MIC</button>
+      <span class="prompt">&gt;</span>
+      <input id="ask-input" maxlength="2000" spellcheck="false"
+             placeholder="type or press Space to talk  ·  /local or /cloud" />
+    </form>
+    <div id="notice" class="notice"></div>
+
+    <section id="help" class="help hidden">
+      <div class="k">PREVIEW KEYS</div>
+      <div><b>1</b> idle &nbsp; <b>2</b> listening &nbsp; <b>3</b> thinking</div>
+      <div><b>4</b> speaking &nbsp; <b>5</b> action &nbsp; <b>6</b>/<b>O</b> offline</div>
+      <div><b>L</b> local/cloud &nbsp; <b>T</b> demo transcript &nbsp; <b>H</b> help</div>
+      <div><b>Space</b> push-to-talk &nbsp; <b>Ctrl+Alt+U</b> wake &nbsp; <b>/</b> chat</div>
+    </section>
+    <div class="hint dim">H = keys</div>
+  </div>
+
+  <script src="boot.js"></script>
+  <script src="scene.js"></script>
+</body>
+</html>

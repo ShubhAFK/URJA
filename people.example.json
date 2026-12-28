@@ -1,0 +1,4 @@
+{
+  "_comment": "Template for local people memory (copy to people.json next to URJA.exe; people.json is git-ignored and NEVER sent to Groq, Tavily, or any log).",
+  "people": []
+}

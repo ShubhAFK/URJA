@@ -1,0 +1,39 @@
+# --- Secrets & personal memory (NEVER commit) ---
+.env
+.env.*
+!.env.example
+memory.json
+people.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+
+# --- Models, voice recordings & large binaries ---
+bin/
+models/
+*.onnx
+*.tflite
+*.bin
+*.gguf
+*.whl
+*.zip
+*.tar.bz2
+*.wav
+
+# --- Logs / runtime ---
+logs/
+*.log
+
+# --- OS / editor ---
+desktop.ini
+Thumbs.db
+.vscode/
+.idea/

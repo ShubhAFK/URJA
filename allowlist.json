@@ -1,0 +1,119 @@
+{
+  "_comment": "URJA Stage 3/3b allowlist. Edit this file to control which apps URJA may launch, which folders it may search, and which HTTPS sites/search engine it may open. Only .exe paths listed here can be launched (no shell, no arbitrary URLs, no delete, no send). %APPDATA%\\URJA\\allowlist.json overrides this file if present.",
+  "apps": {
+    "notepad": {
+      "paths": [
+        "%WINDIR%\\System32\\notepad.exe"
+      ],
+      "aliases": ["note pad", "notebed", "notepat", "not pad", "notes"]
+    },
+    "calculator": {
+      "paths": [
+        "%WINDIR%\\System32\\calc.exe"
+      ],
+      "aliases": ["calc", "calculator app"]
+    },
+    "chrome": {
+      "paths": [
+        "%ProgramFiles%\\Google\\Chrome\\Application\\chrome.exe",
+        "%ProgramFiles(x86)%\\Google\\Chrome\\Application\\chrome.exe",
+        "%LOCALAPPDATA%\\Google\\Chrome\\Application\\chrome.exe"
+      ],
+      "aliases": ["google chrome", "browser"]
+    },
+    "edge": {
+      "paths": [
+        "%ProgramFiles(x86)%\\Microsoft\\Edge\\Application\\msedge.exe",
+        "%ProgramFiles%\\Microsoft\\Edge\\Application\\msedge.exe"
+      ],
+      "aliases": ["microsoft edge"]
+    },
+    "explorer": {
+      "paths": [
+        "%WINDIR%\\explorer.exe"
+      ],
+      "aliases": ["file explorer", "files"]
+    }
+  },
+  "web": {
+    "search_url": "https://www.google.com/search?q=",
+    "browsers": ["chrome", "edge"]
+  },
+  "sites": {
+    "youtube": {
+      "url": "https://www.youtube.com",
+      "aliases": ["you tube"]
+    },
+    "gmail": "https://mail.google.com",
+    "github": "https://github.com"
+  },
+  "command_aliases": {
+    "quit_app": [
+      "quick program",
+      "quick the program",
+      "quite program",
+      "equip program",
+      "quick app",
+      "quick the app",
+      "quick urja",
+      "quit urge",
+      "quit orja",
+      "quit erja",
+      "exit urge",
+      "exit orja",
+      "exit erja",
+      "close urge",
+      "close orja",
+      "urja quick",
+      "urge quit",
+      "orja quit",
+      "erja quit",
+      "aboard program",
+      "a board program",
+      "a bort program",
+      "shut dun program",
+      "shut dun the program",
+      "shut dawn program",
+      "shot down program"
+    ],
+    "shutdown_pc": [
+      "shut dun pc",
+      "shut dun the pc",
+      "shut dun my pc",
+      "shut dun computer",
+      "shut dun the computer",
+      "shut dun the laptop",
+      "shut dun the system",
+      "shut dun windows",
+      "shut dawn pc",
+      "shut dawn the pc",
+      "shut dawn the computer",
+      "shut dawn the laptop",
+      "shut dawn the system",
+      "shot down pc",
+      "shot down the pc",
+      "shot down the computer",
+      "shot down the laptop",
+      "shot down the system",
+      "shut down the peace",
+      "shut down peace",
+      "shut down the piece",
+      "shut down the busy",
+      "power of the pc",
+      "power of pc",
+      "power of the computer",
+      "power of the laptop"
+    ]
+  },
+  "search_roots": [
+    "~/Desktop",
+    "~/Documents",
+    "~/Downloads"
+  ],
+  "search_options": {
+    "max_depth": 4,
+    "max_results": 8,
+    "max_entries_scanned": 10000,
+    "ignore_dirs": [".git", "node_modules", "__pycache__", ".venv", "venv"]
+  }
+}
